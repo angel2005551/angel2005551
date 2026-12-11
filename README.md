@@ -5,7 +5,7 @@
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967783808025)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:themoonmalaky@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Live-Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://angel2005551.github.io)
+[![Portfolio](https://img.shields.io/badge/Live-Portfolio-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://angel2005551.github.io/portfolio/)
 
 <p align="center">
   مطورة تطبيقات هواتف ذكية (iOS & Android) باستخدام <b>Flutter</b> ومصممة واجهات وتجربة مستخدم <b>UI/UX</b> بواسطة Figma. خريجة تقنية معلومات، قمت بإطلاق وتطوير تطبيقات حقيقية تعمل حالياً على App Store و Google Play.
