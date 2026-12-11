@@ -50,16 +50,6 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
----
-
-### 📊 إحصائيات GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=angel2005551&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=angel2005551&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top Languages" width="44%" />
-</p>
-
----
 
 <p align="center">
   <b>📍 صنعاء، اليمن 🇾🇪 | 📞 واتساب: 967783808025+</b>
